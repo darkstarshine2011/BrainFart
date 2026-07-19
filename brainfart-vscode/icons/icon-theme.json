@@ -1,0 +1,10 @@
+{
+    "fileExtensions": {
+        "brainfart": "brainfart_icon"
+    },
+    "iconDefinitions": {
+        "brainfart_icon": {
+            "iconPath": "./file-icon.png"
+        }
+    }
+}

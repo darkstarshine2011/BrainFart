@@ -1,0 +1,36 @@
+{
+    "name": "BrainFart Token Colors",
+    "tokenColors": [
+        {
+            "scope": "keyword.control.loop.brainfart",
+            "settings": {
+                "foreground": "#FF5555",
+                "fontStyle": "bold"
+            }
+        },
+        {
+            "scope": "keyword.operator.pointer.brainfart",
+            "settings": {
+                "foreground": "#50FA7B"
+            }
+        },
+        {
+            "scope": "keyword.operator.arithmetic.brainfart",
+            "settings": {
+                "foreground": "#FFB86C"
+            }
+        },
+        {
+            "scope": "support.function.io.brainfart",
+            "settings": {
+                "foreground": "#8BE9FD"
+            }
+        },
+        {
+            "scope": "variable.other.register.brainfart",
+            "settings": {
+                "foreground": "#BD93F9"
+            }
+        }
+    ]
+}

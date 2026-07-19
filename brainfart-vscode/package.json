@@ -1,0 +1,37 @@
+{
+    "name": "brainfart-lang",
+    "displayName": "BrainFart Language Support",
+    "description": "Official syntax highlighting and file icons for the BrainFart programming language (.brainfart)",
+    "version": "1.0.0",
+    "publisher": "darkstarshine2011",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "icon": "icons/file-icon.png",
+    "contributes": {
+        "languages": [{
+            "id": "brainfart",
+            "aliases": ["BrainFart", "brainfart"],
+            "extensions": [".brainfart"],
+            "configuration": "./language-configuration.json"
+        }],
+        "grammars": [{
+            "language": "brainfart",
+            "scopeName": "source.brainfart",
+            "path": "./syntaxes/brainfart.tmLanguage.json"
+        }],
+        "iconThemes": [{
+            "id": "brainfart-icons",
+            "label": "BrainFart Icons",
+            "path": "./icons/icon-theme.json"
+        }],
+        "themeExtensions": [{
+            "id": "brainfart-color-theme",
+            "label": "BrainFart Injector",
+            "path": "./syntaxes/theme-injection.json"
+        }]
+    }
+}
